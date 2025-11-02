@@ -1,0 +1,11 @@
+geopandas
+shapely
+matplotlib
+networkx
+numpy
+Faker
+rtree
+pyproj
+geojson
+click
+osmnx
